@@ -24,18 +24,26 @@
 <tr>
 <td width="50%" valign="top">
 
-  </td>
+**👤 Name:** Sagor Hossain  
+**📍 Location:** Bangladesh 🇧🇩  
+**💼 Role:** Web Developer  
+**📚 Learning:** Web Developer  
+**🎬 Free Time:** Watching Movie  
+**📧 Email:** mdsagorhossainruman.bd@gmail.com  
+**📞 WhatsApp:** +880148291752
+
+</td>
 <td width="50%" valign="top">
 
-🔭 I'm working as Web Developer
+🔭 I'm working as **Web Developer**
 
-📚 I'm currently learning Web Developer
+📚 I'm currently learning **Web Developer**
 
-⚡ In my free time Watching Movie
+⚡ In my free time **Watching Movie**
 
-📳 Contact Gmail: mdsagorhossainruman.bd@gmail.com
+📳 Contact Gmail: [mdsagorhossainruman.bd@gmail.com](mailto:mdsagorhossainruman.bd@gmail.com)
 
-📞 WhatsApp: +880148291752
+📞 WhatsApp: **+880148291752**
 
 </td>
 </tr>
@@ -72,9 +80,7 @@
 
 <img src="https://skillicons.dev/icons?i=android,chrome,css,facebook,google,html,js,networkx,mysql,nodejs,php,python&theme=dark&perline=6" alt="Skills" />
 
-
-
-
+<br><br>
 
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/android/android-original.svg" height="45" alt="android logo" />
 <img width="12" />
@@ -144,21 +150,10 @@
   <img src="https://visitcount.itsvg.in/api?id=SagorHossainBd&icon=5&color=0" alt="Visit Count" />
 </a>
 
-
-
-
+<br><br>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=120&section=footer&text=Thanks%20For%20Visiting%20%E2%9D%A4%EF%B8%8F&fontSize=28&fontColor=29F700&animation=fadeIn" width="100%" />
 
 </div>
 
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
-
-```yaml
-name      : Sagor Hossain
-location  : Bangladesh 🇧🇩
-role      : Web Developer
-learning  : Web Developer
-free_time : Watching Movie 🎬
-email     : mdsagorhossainruman.bd@gmail.com
-whatsapp  : +880148291752
