@@ -1,63 +1,48 @@
-<!-- ===================================================== --><!--          SAGOR HOSSAIN | GITHUB PROFILE             --><!-- ===================================================== --><div align="center"><a href="https://git.io/typing-svg">
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&pause=1000&color=29F700&background=0D1117&center=true&vCenter=true&random=false&width=650&height=55&lines=HELLO+WORLD!+I'M+SagorHossainBd+%F0%9F%AB%A1;IT'S+A+BRAND%2C+BRO+%F0%9F%94%A5;RESPECT+SagorHossainBd+%F0%9F%8C%B9;TODAY+I+WILL+TELL+YOU+%F0%9F%AB%A3;PLEASE+FOLLOW+MY+GITHUB+%F0%9F%99%8F;THANK+YOU+FOR+VISITING+MY+PROFILE+%E2%9D%A4%EF%B8%8F;BANGLADESH+%F0%9F%87%A7%F0%9F%87%A9" alt="Typing SVG"/>
-</a><br/><img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&height=3&section=header" width="100%"/></div><!-- ================= ABOUT ME ================= -->💫 About Me
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=29F700&background=000000&random=false&width=435&lines=HELLO+WROLD!+I'M+SagorHossainBd+HERE+%F0%9F%AB%A1;IT%E2%80%99S+A+BRAND+BRO+%F0%9F%94%A5;RESPECT+SagorHossainBd+%F0%9F%8C%B9;TODAY+I+WILL+TELL+YOU+%F0%9F%AB%A3;PLEASE+FOLLOW+MY+GITHUB+%F0%9F%99%8F;THANK+YOU+VISIT+MY+PROFILE+%E2%9D%A4%EF%B8%8F;BANGLADESH%F0%9F%87%A7%F0%9F%87%A9" alt="Typing SVG" /></a>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/WEB-DEVELOPER-29F700?style=for-the-badge&labelColor=0D1117"/>
-  <img src="https://img.shields.io/badge/LOCATION-BANGLADESH-8957E5?style=for-the-badge&labelColor=0D1117"/>
-</p><p align="left">
-  👋 Hello! I'm <b>Sagor Hossain</b> from <b>Bangladesh 🇧🇩</b>.
-  <br/><br/>
-  🔭 Working as a <b>Web Developer</b><br/>
-  📚 Currently learning <b>Web Development</b><br/>
-  ⚡ In my free time, I enjoy <b>Watching Movies 🎬</b><br/>
-  📧 Gmail: <a href="mailto:mdsagorhossainruman.bd@gmail.com">mdsagorhossainruman.bd@gmail.com</a><br/>
-  📱 WhatsApp: <b>+880148291752</b>
-</p><br/><!-- ================= SOCIALS ================= -->🌐 Socials
+# 💫 About Me:
 
-<div align="left"><a href="https://facebook.com/mdsagorhossainruman.bd1">
-<img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook"/>
-</a>
-<a href="https://instagram.com/mdsagorhossainruman.bd">
-<img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/>
-</a></div><br/><!-- ================= TECHNOLOGIES ================= -->💻 🛠 Language and Tools
+<p align="left">I'm ... from ....Bangladesh <br><br>- 🔭 I’m working as ... Web Developer<br>- 📚 I'm currently learning ... Web Developer<br>- ⚡ In my free time I ... Watching Movie <br> - 📳 Contact Gmail:- mdsagorhossainruman.bd@gmail.com<br>- WhatsApp :- +880148291752</p>
 
-<div align="center"><img src="https://img.shields.io/badge/TECHNOLOGY-STACK-29F700?style=for-the-badge&labelColor=0D1117"/><br/><br/>
+## 🌐 Socials:
+[![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://facebook.com/mdsagorhossainruman.bd1) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/mdsagorhossainruman.bd) 
 
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/android/android-original.svg" height="48" alt="Android"/>
-&nbsp;&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/chrome/chrome-original.svg" height="48" alt="Chrome"/>
-&nbsp;&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="48" alt="CSS3"/>
-&nbsp;&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/facebook/facebook-original.svg" height="48" alt="Facebook"/>
-&nbsp;&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/google/google-original.svg" height="48" alt="Google"/><br/><br/>
+# 💻 🛠 Language and tools:
+<div align="left">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/android/android-original.svg" height="40" alt="android logo"  />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/chrome/chrome-original.svg" height="40" alt="chrome logo"  />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="40" alt="css3 logo"  />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/facebook/facebook-original.svg" height="40" alt="facebook logo"  />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/google/google-original.svg" height="40" alt="google logo"  />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="40" alt="html5 logo"  />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="40" alt="javascript logo"  />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/networkx/networkx-original.svg" height="40" alt="networkx logo"  />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" height="40" alt="mysql logo"  />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" height="40" alt="nodejs logo"  />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg" height="40" alt="php logo"  />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="40" alt="python logo"  />
+</div>
 
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="48" alt="HTML5"/>
-&nbsp;&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="48" alt="JavaScript"/>
-&nbsp;&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/networkx/networkx-original.svg" height="48" alt="NetworkX"/>
-&nbsp;&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" height="48" alt="MySQL"/><br/><br/>
+# 📊 GitHub Stats:
+![](https://github-readme-stats.vercel.app/api?username=SagorHossainBd&theme=radical&hide_border=false&include_all_commits=false&count_private=false)<br/>
+![](https://github-readme-streak-stats.herokuapp.com/?user=SagorHossainBd&theme=radical&hide_border=false)<br/>
+![](https://github-readme-stats.vercel.app/api/top-langs/?username=SagorHossainBd&theme=radical&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
 
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" height="48" alt="NodeJS"/>
-&nbsp;&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg" height="48" alt="PHP"/>
-&nbsp;&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="48" alt="Python"/></div><br/><!-- ================= GITHUB STATS ================= -->📊 GitHub Stats
+### ✍️ Random Dev Quote
+![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight)
 
-<div align="center"><img width="49%" src="https://github-readme-stats.vercel.app/api?username=SagorHossainBd&theme=radical&hide_border=true&include_all_commits=false&count_private=false&show_icons=true" alt="GitHub Stats"/><img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=SagorHossainBd&theme=radical&hide_border=true" alt="GitHub Streak"/><br/><br/>
+---
+[![](https://visitcount.itsvg.in/api?id=SagorHossainBd&icon=5&color=0)](https://visitcount.itsvg.in)
 
-<img width="55%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SagorHossainBd&theme=radical&hide_border=true&include_all_commits=false&count_private=false&layout=compact" alt="Top Languages"/></div><br/><!-- ================= DEV QUOTE ================= -->✍️ Random Dev Quote
-
-<div align="center"><img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Random Developer Quote"/></div><br/><!-- ================= PROFILE VISITORS ================= --><div align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&height=2&section=footer" width="100%"/><br/><img src="https://visitcount.itsvg.in/api?id=SagorHossainBd&icon=5&color=0" alt="Profile Visitors"/><br/><br/>
-
-💚 THANK YOU FOR VISITING MY PROFILE!
-
-🔥 RESPECT • LOYALTY • BRAND • SAGOR 🔥
-
-<sub>🇧🇩 Proudly From Bangladesh | Developed with ❤️</sub>
-
-</div><!-- Proudly created with GPRM (https://gprm.itsvg.in) -->
+<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
